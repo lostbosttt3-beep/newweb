@@ -1,0 +1,5 @@
+{
+  "name": "Smart Inventory Locator",
+  "description": "An AI-powered web application to digitize paper inventory receipts, intelligently organize items, and provide a rapid search with auto-scrolling to locate products instantly.",
+  "requestFramePermissions": []
+}
